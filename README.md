@@ -1,1 +1,1 @@
-# dynamic-application-configuration-platform
+# dynamic-configuration-platform
